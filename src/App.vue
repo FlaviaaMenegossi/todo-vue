@@ -65,13 +65,9 @@ const cadastraTarefa = () => {
   <div class="container">
     <Cabecalho :tarefas-pendentes="getTarefasPendentes().length"/>
     <Formulario :trocar-filtro="evento => estado.filtro = evento.target.value" v-model="estado.tarefaTemp" :cadastra-tarefa="cadastraTarefa" />
-    <!-- <ListaDeTarefas :tarefas="getTarefasFiltradas()"/> -->
+    <ListaDeTarefas :tarefas="getTarefasFiltradas()"/>
     
   </div>
 </template>
 
-<style scoped>
-.done {
-  text-decoration: line-through;
-}
-</style>
+
